@@ -160,6 +160,8 @@ uv run explainer review <slug> --final
 uv run explainer check <slug> --final
 ```
 
+A final takes roughly 4 minutes per minute of video on 4 cores; run it in the background.
+
 Finished videos go to `dist/v1/`, `dist/v2/`, … and are never overwritten:
 
 - `<slug>-captioned.mp4`: 1080p60, captions burned in. Send this one to the user.
