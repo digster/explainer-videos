@@ -20,6 +20,8 @@ from . import Speech
 
 # This export exposes phoneme durations; the plain `...-ONNX` one does not.
 _REPO = "onnx-community/Kokoro-82M-v1.0-ONNX-timestamped"
+# Pinned, so that rebuilding an old video gives the same voice and the same timing.
+_REVISION = "dd4401a9add81ac692d20e240d22ec9dda82cc29"
 # Past ~400 phonemes the model starts to rush (see VOICES.md on the model card).
 _MAX_PHONEMES = 400
 
@@ -27,9 +29,9 @@ _MAX_PHONEMES = 400
 def _fetch(name: str) -> str:
     """A model file, from the local cache when possible so that work continues offline."""
     try:
-        return hf_hub_download(_REPO, name, local_files_only=True)
+        return hf_hub_download(_REPO, name, revision=_REVISION, local_files_only=True)
     except LocalEntryNotFoundError:
-        return hf_hub_download(_REPO, name)
+        return hf_hub_download(_REPO, name, revision=_REVISION)
 
 
 class _TimedKokoro(KokoroOnnx):
