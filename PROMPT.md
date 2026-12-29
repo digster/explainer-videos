@@ -11,3 +11,4 @@
 - Create detailed instructions for this in the project's claude file. So that when I ask to add a topic, the instructions are picked from there and the video created accordingly.
 - The default heart voice is fine. I also have a question regarding the storage. I understand that you won't be able to store the big videos, but the things that we used to bootstrap the video, will those still be saved somewhere? so that, if and when required in the future I can create them again?
 - Also, are the resources kept separated in folders by video?
+- rename the default branch to main
