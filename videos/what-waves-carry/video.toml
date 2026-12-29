@@ -1,0 +1,9 @@
+title = "What Does a Wave Actually Carry?"
+
+[narration]
+voice = "af_heart"
+speed = 0.9
+
+[audio]
+music = "ambient"
+music_level = -21
