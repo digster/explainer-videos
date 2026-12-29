@@ -25,6 +25,7 @@ import numpy as np
 from manim import ImageMobject, MovingCameraScene, ThreeDScene, config
 from PIL import Image
 
+from .camera import FastCamera
 from .layout import audit
 from .project import Project
 
@@ -165,6 +166,9 @@ class Narrated:
 
 class NarratedScene(Narrated, MovingCameraScene):
     """The default: 2D with a camera that can pan and zoom (`self.camera.frame`)."""
+
+    def __init__(self, **kwargs) -> None:
+        super().__init__(camera_class=FastCamera, **kwargs)
 
 
 class Narrated3DScene(Narrated, ThreeDScene):

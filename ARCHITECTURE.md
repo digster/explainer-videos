@@ -29,6 +29,7 @@ Captions come from the same word times and cannot drift from the voice.
 | `script.py` | Parses `script.md` into beats: words, cues, pauses |
 | `voice/` | `Provider` protocol, caching, pauses, manifest. `kokoro.py` is the local voice |
 | `scene.py` | `NarratedScene`: `beat()`, cue timing, `sfx()`, Blender footage |
+| `camera.py` | Draws upright images without Manim's slow perspective warp |
 | `theme.py` | Colors, type, backgrounds, glow, the caption zone |
 | `layout.py` | Finds text that is cut off, overlapping, tiny or behind the captions |
 | `blender/` | Runs shots in an isolated Python; `kit.py` is the helper library inside Blender |

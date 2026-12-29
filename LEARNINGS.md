@@ -16,6 +16,9 @@ Pitfalls that cost time once. Add to this file whenever something surprising tur
 - The fonts in `assets/fonts` are static on purpose: the same files serve Pango (scenes), libass
   (captions) and Pillow (contact sheets), which do not all handle variable fonts alike.
 
+- **Images are slow.** Manim warps each one in full on every frame, which was 80% of a 1080p render.
+  `FastCamera` avoids that for upright images; a *rotated* image still takes the slow path.
+
 ## Voice
 
 - **Do not install `misaki[en]`.** The extra brings in torch (6 GB with CUDA), and its transformer
