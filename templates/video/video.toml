@@ -1,0 +1,9 @@
+title = "{{title}}"
+
+[narration]
+voice = "af_heart"  # `explainer audition` compares voices
+speed = 0.9
+
+[audio]
+music = "ambient"   # "ambient", "none", or a file such as "assets/track.wav"
+music_level = -21   # LU below the voice
