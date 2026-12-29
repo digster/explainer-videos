@@ -29,3 +29,13 @@ thinks the people are travelling.
   them would cost the ending its simplicity.
 - In the animations a crest moving right means the water at the crest also moves
   right (clockwise loops). That is the true direction; do not mirror it.
+
+## Visual ideas considered
+
+1. **A duck on a pond, then a stadium wave, then dots that loop** (chosen). The duck breaks the wrong
+   idea in one shot, everybody already understands the stadium, and the dots turn it into the real
+   mechanism: identical loops, each a little later, *are* the wave.
+2. **A flicked rope.** Clean and mathematical, but nobody believes rope travels along a rope, so there
+   is no misconception to break.
+3. **Falling dominoes.** Shows motion being handed on, but dominoes do not return to where they
+   started, which is the whole point.
