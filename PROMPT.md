@@ -10,3 +10,4 @@
 - Make sure there are proper English captions. We don't have an audio API currently and we might add it in the future. But till then use whatever's the best English tts or any other way to achieve a natural language voiceover.
 - Create detailed instructions for this in the project's claude file. So that when I ask to add a topic, the instructions are picked from there and the video created accordingly.
 - The default heart voice is fine. I also have a question regarding the storage. I understand that you won't be able to store the big videos, but the things that we used to bootstrap the video, will those still be saved somewhere? so that, if and when required in the future I can create them again?
+- Also, are the resources kept separated in folders by video?
