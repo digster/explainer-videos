@@ -42,3 +42,9 @@ Pitfalls that cost time once. Add to this file whenever something surprising tur
 
 - **Look at the frames.** Static dots, a wrong typeface and a wave that had already left the frame
   when it was named all rendered without errors or warnings.
+
+## Shell
+
+- **`command | grep -q` under `set -o pipefail` fails at random**: grep exits on the first match and the
+  command dies of a closed pipe. Capture the output first.
+- **Test setup on a fresh clone.** That is what found the bug above; the working copy never showed it.

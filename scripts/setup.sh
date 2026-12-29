@@ -30,8 +30,9 @@ if ! command -v uv >/dev/null; then
 fi
 uv sync --quiet
 
-# Captions are burned in with libass, which some ffmpeg builds leave out.
-if ! ffmpeg -hide_banner -filters 2>/dev/null | grep -q ' ass '; then
+# Captions are burned in with libass, which some ffmpeg builds leave out. Not piped
+# into `grep -q`: that closes the pipe early, and pipefail then blames ffmpeg.
+if [[ "$(ffmpeg -hide_banner -filters 2>/dev/null)" != *" ass "* ]]; then
   echo "This ffmpeg has no libass support, which burned-in captions need." >&2
   exit 1
 fi
