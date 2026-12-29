@@ -1,0 +1,15 @@
+# Regenerated from source
+videos/*/build/
+videos/*/dist/
+media/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local settings
+.env
+.DS_Store
