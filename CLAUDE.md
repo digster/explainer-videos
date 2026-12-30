@@ -47,7 +47,7 @@ Read `LEARNINGS.md` (mistakes already paid for) and the last two files in `memor
 | Step | Produces | Done when |
 | --- | --- | --- |
 | 1. Research | `research.md` | Every claim has a source; the one idea fits in a sentence |
-| 2. Concept | `research.md`, "Visual ideas considered" | One central image carries the whole video |
+| 2. Concept | `research.md`: approach, look, visual ideas | The topic chose the form, and one central image carries the video |
 | 3. Script | `script.md` | It sounds like a person talking, and every beat says what moves |
 | 4. Voice | `explainer voice`, `explainer listen` | No mispronounced words; cue times are known |
 | 5. Scenes | `scenes.py`, `blender/`, `assets/` | Each contact sheet tells the story with the sound off |
@@ -64,8 +64,8 @@ universities and review papers; use popular articles for stories and check their
 Look for:
 
 - **The one idea.** What would a viewer tell a friend tomorrow? Everything else is cut.
-- **The misconception** most people hold. Showing it convincingly, then breaking it, is the
-  strongest hook there is.
+- **The misconception** most people hold. Showing it convincingly, then breaking it, is
+  often the strongest hook.
 - **The aha moment**: the single image after which the idea cannot be unseen.
 - **A bridge from the familiar**, and the point where that analogy breaks.
 - **Who explains this topic best**, in any medium: channels, books, lectures, museum exhibits, interactive
