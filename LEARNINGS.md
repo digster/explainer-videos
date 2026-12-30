@@ -2,6 +2,12 @@
 
 Pitfalls that cost time once. Add to this file whenever something surprising turns up.
 
+## Requests
+
+- **"X, Y, etc." means "things like X and Y".** The first version of `CLAUDE.md` took the two channels named
+  as examples for the whole standard and fixed one look for every video. Work out what the examples
+  have in common, research more of the same kind, and write down the principle.
+
 ## Manim
 
 - **An updater only runs if the mobject that carries it is in the scene.** Playing `FadeIn` on the

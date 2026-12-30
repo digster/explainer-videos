@@ -13,3 +13,7 @@
 - Also, are the resources kept separated in folders by video?
 - rename the default branch to main
 - Branch is renamed
+
+## 2026-12-30
+
+- One thing that I had not expected in the claude's project file was that I had given you examples about 3B1B and Kurzgesagt and written 'etc'. I expected you to extrapolate from those examples and pick more such great channels and be influenced by their principles. You literally only picked those two and added instructions specific to them.

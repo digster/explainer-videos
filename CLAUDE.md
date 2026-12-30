@@ -1,16 +1,37 @@
 # Explainer videos
 
-This repo turns a topic into a narrated, captioned explainer video. The benchmark is
-3Blue1Brown (one idea, seen so clearly that it feels obvious) and Kurzgesagt (rich flat
-illustration, warmth, wit, constant motion). A diagram with a voice over it is a failure.
+This repo turns a topic into a narrated, captioned explainer video. The standard is the best visual
+explaining there is, wherever it comes from: 3Blue1Brown, Kurzgesagt, Veritasium, Primer, Steve Mould,
+Branch Education, Vox, TED-Ed, CGP Grey, and older masters such as *Powers of Ten* and Hans Rosling. They
+look nothing alike. What they share are the principles below, and those are what to aim for. A diagram
+with a voice over it is a failure.
 
 **When the user names a topic ("add a video on X", "explain Y", or just "Z"), run the whole
 workflow below, from research to delivered video.** Do not stop for approval between steps.
 Ask first only if the topic is so ambiguous that two readings would make different videos.
 Otherwise pick the most interesting angle, say which one you picked, and go.
 
-`videos/what-waves-carry/` is the reference: a finished one-minute video that uses every part
-of the toolkit. Read its `research.md`, `script.md` and `scenes.py` before your first video.
+`videos/what-waves-carry/` is the reference for *how to use the toolkit*: a finished one-minute video
+that touches every part of it. Read its `script.md` and `scenes.py` before your first video. Do not
+imitate its look or structure; a different topic needs different ones.
+
+## What great explainers share
+
+1. **They make you love the question** before they answer it.
+2. **They take on what you already believe.** Clear explanations alone leave wrong ideas in place and
+   make people surer of them. Show the misconception, let it fail, then replace it.
+3. **They show, then tell.** Picture, example or analogy first; the name, rule or equation after.
+4. **They let the thing explain itself.** Run the mechanism, the simulation, the experiment, the story.
+   What viewers see happen convinces them more than what they are told.
+5. **They ask for a guess.** A viewer who has predicted something needs to know the answer.
+6. **They link with "but" and "therefore"**, never "and then".
+7. **They show how we know**: the evidence, the data, the wrong turns, and what is still open.
+8. **They point.** At any moment it is obvious where to look, and why.
+9. **They cut.** Whatever does not serve the one idea goes, however interesting.
+10. **They let the topic choose the form**, and they have a voice: curious, warm, a little playful.
+
+`docs/INFLUENCES.md` has the sources, and what to learn from whom. It is a starting set. Every topic has
+its own great explainers, and finding them is part of the research.
 
 ## Before you start
 
@@ -47,7 +68,9 @@ Look for:
   strongest hook there is.
 - **The aha moment**: the single image after which the idea cannot be unseen.
 - **A bridge from the familiar**, and the point where that analogy breaks.
-- **How others have explained it**, so that you can find a fresher or clearer way.
+- **Who explains this topic best**, in any medium: channels, books, lectures, museum exhibits, interactive
+  pages. Find at least three that go beyond the names in this file. Note what makes each work, where
+  it loses people, and what you will do that none of them does.
 - **The true shape of the thing**: real formulas, proportions, directions, orders of magnitude.
   Animations are computed from these, not drawn to look about right.
 
@@ -57,14 +80,45 @@ where it began"). Never state in the video something you could not source.
 
 ### 2. Concept
 
-Write down at least three different ways to *show* the core idea. Prefer the one that:
+Read `docs/INFLUENCES.md`, then decide three things in this order. Write them in `research.md`.
 
-1. works with the sound off,
-2. moves because of the idea (the motion *is* the explanation, not decoration on top of it),
-3. can start simple and grow into the full picture without cutting away.
+**The approach.** Which way of explaining does this topic call for?
 
-Then give this video its own world: a setting, a palette with fixed meanings, and one character or
-object to follow. Two videos should not look alike beyond type and polish.
+| Approach | Reach for it when the topic is |
+| --- | --- |
+| Build the intuition | Abstract structure: maths, algorithms, laws of nature |
+| Run the simulation | Many simple parts with a surprising whole: evolution, markets, epidemics |
+| Open it up | A machine, a building, a chip, a body |
+| Do the experiment | A physical effect that intuition gets wrong |
+| Follow one thing | A process or a system with many stages |
+| Chase the mystery | A discovery, a dispute, an open question |
+| Travel through scale | Bigger, smaller, older or faster than experience |
+| Read the map | History, borders, trade, climate, war |
+| Let the data move | Change over time, comparison, distribution |
+| Take the work apart | Music, film, art, language, design |
+| Tell a fable | Ethics, philosophy, psychology, anything people already have opinions on |
+| Argue from the rules | Voting, law, money, power, games |
+
+Or invent one. Say why it beats the runner-up. If it is the approach of the last two videos, make sure
+the topic chose it and not habit.
+
+**The central image.** Write down at least three different ways to *show* the core idea. Prefer the one
+that works with the sound off, that moves because of the idea (the motion *is* the explanation, not
+decoration on top of it), and that can grow from simple to complete without cutting away.
+
+**The look.** Give the video its own world: a setting, a palette with fixed meanings, and something or
+someone to follow. Choose from the whole range, for example:
+
+- *Night glow*: luminous lines on deep color. Maths, space, waves.
+- *Storybook*: rich flat places with characters. Biology, society, fables.
+- *Paper and ink*: dark lines on warm paper, one accent. Ideas worked out by hand, history.
+- *Blueprint*: section views, callouts, a drafting grid. Engineering.
+- *Studio 3D*: real materials under soft light. Machines, molecules, planets.
+- *Map room*: terrain, routes, borders. History, trade.
+- *Toy world*: many small simple figures on a bright stage. Simulations.
+- *Collage*: archive pictures, cut-outs, big type. Culture, history.
+
+No two videos should look alike beyond type and polish.
 
 ### 3. Script
 
@@ -82,8 +136,16 @@ Write for the ear, then read it back as if speaking to one curious friend.
 - **Never narrate what is plainly visible, and never show the narration as bullet points.**
 - **End on the idea**, restated in a way that only makes sense now. No summary, no call to action.
 
-Shape: hook → the naive view → where it breaks → build the real picture step by step → the aha →
-zoom out to why it matters → last line. Length follows the idea: aim for 3 to 5 minutes (roughly
+Pick the story shape that fits the approach:
+
+- **Belief, broken, rebuilt**: the naive view, where it fails, the real picture. The safest default.
+- **Mystery**: a strange fact, clues in the order they were found, the answer that explains them all.
+- **Reinvention**: the simplest version that could work, how it fails, the part that fixes it, repeat until
+  the real thing stands there and every piece has a reason.
+- **Journey**: one traveller, a chain of places, each one posing the problem that leads to the next.
+- **Escalation**: one simple rule applied to ever bigger or stranger cases until it surprises.
+
+All of them open with a hook, reach one clear aha, step back to why it matters, and stop. Length follows the idea: aim for 3 to 5 minutes (roughly
 450 to 750 words) unless the user says otherwise. Shorter and complete beats longer and padded.
 
 `script.md` is the single source for voice, captions and timing:
@@ -177,6 +239,8 @@ different take on the same topic, make a new folder, `<slug>-v2`. Never delete a
 
 ## Visual language
 
+These rules hold for every look.
+
 **Motion**
 
 - Something meaningful moves at all times, even if it is only water breathing. Never hold a frozen
@@ -200,10 +264,12 @@ different take on the same topic, make a new folder, `<slug>-v2`. Never delete a
 **Color and form**
 
 - Give each color one meaning in the first scene and keep it to the end. Write it in the docstring of
-  `scenes.py`. The brightest color belongs to what the viewer should follow.
-- Saturated accents on deep backgrounds. Gradient skies and a pool of light rather than flat black.
-- Rounded, chunky, friendly shapes. Give living things a face; the audience follows characters.
-- `glow` marks one important thing at a time.
+  `scenes.py`. The strongest contrast belongs to what the viewer should follow.
+- Commit to the look you chose. Line weight, corners, texture, light and motion should all belong to the
+  same world.
+- Give backgrounds some depth: a gradient, a pool of light, a grain. Never flat black or plain white.
+- Characters earn their place by *doing* something in the explanation. When they do, give them a face.
+- Highlight one important thing at a time (`glow` on dark looks; weight or color on light ones).
 - Do not rely on red versus green alone.
 
 **Truth**
@@ -219,6 +285,8 @@ different take on the same topic, make a new folder, `<slug>-v2`. Never delete a
 | **SVG in `assets/`** | Characters and props: draw them as layered paths, load with `SVGMobject` |
 | **Blender** | Where light, material or depth carry the meaning: oceans, planets, molecules, machines |
 | **`Narrated3DScene`** | Simple mathematical 3D: axes, surfaces, vectors |
+| **Simulation** | Agents, particles, fluids, chance: compute with NumPy and a fixed seed, then draw the recorded states |
+| **Maps** | [Natural Earth](https://www.naturalearthdata.com/) outlines (public domain), saved as GeoJSON in `assets/`, drawn as polygons |
 | **Images, data** | Real photos or datasets when reality is the point. Only public-domain or openly licensed, credited in `research.md` |
 
 Aim for one or two Blender shots in a longer video, at the moments that deserve awe. On a 4-core
@@ -251,6 +319,8 @@ class Pond(NarratedScene):  # same name as "## Pond" in script.md
   waits for it. `beat.remaining(spare=0)` lasts to the end of the narration.
 - `self.sfx(name, gain=0, delay=0)`: `pop`, `tick`, `chime`, `whoosh`, `thud`, `drop`. Use them on
   physical events, sparingly; `chime` is for the aha, once or twice per video.
+- `backdrop(top, …, bottom, light=…)` paints any background. The theme's colors suit dark looks; for light
+  ones pass your own, and `INK` or another dark color to `label` and `math`, whose default is near white.
 - `label(text, size, color, weight)` for all text and `math("e^(i pi) + 1 = 0")` for equations. The
   syntax is [Typst](https://typst.app/docs/reference/math/), not LaTeX. Mark a part with
   `{{ part : name }}` to reach it with `.select("name")`. Never use Manim's `Text` or `MathTex`
@@ -278,6 +348,9 @@ Before `--final`, answer each of these honestly. One "no" means another round.
 
 - [ ] Would someone who does not care about the topic keep watching after 10 seconds?
 - [ ] Is there a moment where the idea clicks *visually*?
+- [ ] Did the topic choose the approach and the look, or did habit? Is it clearly different from the last
+      two videos, and a copy of nobody?
+- [ ] Is the viewer invited to guess, at least once?
 - [ ] Do the contact sheets tell the story without words?
 - [ ] Is every claim in the script sourced in `research.md`?
 - [ ] Does every picture land on its word?
@@ -302,5 +375,9 @@ returns none, align the audio in the adapter. Nothing else changes; every video 
 - A video must be rebuildable from git alone. Commit everything it uses that is not generated by the
   pipeline: downloaded images, datasets and music go in the video's `assets/`, with their source and
   license in `research.md`.
+- Treat the examples in a request as samples of a kind, not as the full list. "Etc." asks you to extend it
+  with your own research and judgment.
+- When a video or a search turns up an explainer who teaches something new, add it to
+  `docs/INFLUENCES.md`.
 - With every change: append the prompt to `PROMPT.md`, a summary to `memory/YYYY-MM-DD.md`, new
   pitfalls to `LEARNINGS.md`, and add the video to the table in `README.md`.

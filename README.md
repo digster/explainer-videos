@@ -29,6 +29,9 @@ uv run explainer build what-waves-carry --final   # writes videos/what-waves-car
   guide. Burned in, as a switchable track, and as `.srt` and `.vtt`
 - **Music and effects**: synthesized, so there is nothing to license
 
+Each topic gets its own approach and look, chosen from principles shared by many of the best visual
+explainers. [docs/INFLUENCES.md](docs/INFLUENCES.md) lists them, with sources.
+
 The voice comes first and sets the clock: animations are timed to words in the script, so changing a
 sentence re-times the video. [ARCHITECTURE.md](ARCHITECTURE.md) explains how.
 
